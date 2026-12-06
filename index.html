@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesonal Portfolio</title>
+</head>
+
+<body>
+    <h1 style="text-align: center; color:gold;">Ahmed Reda Ali</h1>
+    <p style="text-align: center; color:gray;">Front End Developer | Angular</p>
+
+    <h2 style="color: violet;">About Me</h2>
+    <table cellpadding="40">
+        <tbody>
+            <tr>
+
+                <td>
+                    <img style="display: block; padding-bottom: 5px;" width="150px" src="./Images/Ahmed.jpg"
+                        alt="Ahmed Reda">
+                    <a href="https://www.facebook.com/ahmed.reda.727693/"><img width="30px" src="./Images/facebook.png"
+                            alt="Facebook"></a>
+                    <a href="#"><img width="30px" src="./Images/instagram.png" alt="Instagram"></a>
+                    <a href="#"><img width="30px" src="./Images/x.png" alt="X"></a>
+                    <a href="https://github.com/AhmedReda19077"><img width="30px" src="./Images/github.png"
+                            alt="Github"></a>
+                </td>
+
+                <td>
+                    <p>my name is Ahmed Reda. I am 24 years old. I graduated from the Faculty of Computers and
+                        Information. I am a Front-End Developer specializing in Angular.</p>
+
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae deleniti nostrum veniam maxime
+                        tenetur facilis placeat dolorum optio libero ullam!</p>
+
+                    <h3 style="background-color: blanchedalmond;">Skills</h3>
+                    <ul>
+                        <li><a style="text-decoration: none;" href="#">HTML</a></li>
+                        <li><a style="text-decoration: none;" href="#">CSS</a></li>
+                        <li><a style="text-decoration: none;" href="#">JavaScript</a></li>
+                        <li><a style="text-decoration: none;" href="#">Angular</a></li>
+                    </ul>
+                </td>
+
+            </tr>
+        </tbody>
+    </table>
+
+    <h2 style="color: violet;">Expereince Timeline</h2>
+    <p>Professional Expereince Overview</p>
+    <table border="1" style="width: 100%; text-align: center;">
+
+        <thead style="background-color: #09c; color: white;">
+            <tr>
+                <th>Company</th>
+                <th>Logo</th>
+                <th>Role</th>
+                <th>Key</th>
+                <th>Data</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="2">Google</td>
+                <td rowspan="2"><img width="100" src="./Images/google.png" alt="Google"></td>
+                <td>Front-End Developer</td>
+                <td>Mentor Front-End</td>
+                <td>2020 - 2022</td>
+            </tr>
+            <tr>
+                <td>Back-End Developer</td>
+                <td>Mentor Back-End</td>
+                <td>2022 - 2024</td>
+            </tr>
+            <tr>
+                <td>Samsung</td>
+                <td><img width="100" src="./Images/samsung.svg" alt="Samsung"></td>
+                <td>Back-End Developer</td>
+                <td>Mentor Back-End</td>
+                <td>2024 - 2025</td>
+            </tr>
+            <tr>
+                <td>Com</td>
+                <td><img width="100" src="./Images/www.png" alt="Com"></td>
+                <td>Front-End Developer</td>
+                <td>Mentor Front-End</td>
+                <td>2025 - 2026</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="5">Total Expereince : +5 Years In Front-End</td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <h2 style="color: violet;">Contact Me</h2>
+    <p">Feel Free To Reach Out To Me Using The Form Below.I'd Love To Hear From You!</p>
+
+        <form action="">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <table style="width: 75%;">
+                    <tr>
+                        <td>
+                            <label for="fName">First Name : </label>
+                        </td>
+                        <td>
+                            <input id="fName" type="text" name="fName">
+                        </td>
+                        <td>
+                            <label for="lName">Last Name : </label>
+                        </td>
+                        <td>
+                            <input id="lName" type="text" name="lName">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="email">Email : </label>
+                        </td>
+                        <td>
+                            <input id="email" type="email" name="email">
+                        </td>
+                        <td>
+                            <label for="number">Number : </label>
+                        </td>
+                        <td>
+                            <input id="number" type="tel" name="number">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="date">Date : </label>
+                        </td>
+                        <td>
+                            <input id="date" type="date" name="date">
+                        </td>
+                        <td>
+                            <label for="time">Time : </label>
+                        </td>
+                        <td>
+                            <input id="time" type="time" name="time">
+                        </td>
+                    </tr>
+
+                </table>
+            </fieldset>
+
+            <fieldset>
+                <legend>Project Details</legend>
+                <table style="width: 75%;">
+                    <tr>
+                        <td><label for="projectType">Project Type : </label></td>
+                        <td><input id="projectType" type="text" name="projectType"></td>
+
+                        <td><label for="projectDisc">Project Discription : </label></td>
+                        <td> <textarea id="projectDisc" type="text" name="projectDisc"></textarea> </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <h3>Budget Range : </h3>
+
+                            <input type="radio" name="budget" id="under5000" value="under5000">
+                            <label for="under5000">Under-5000$</label>
+                            <br>
+                            <input type="radio" name="budget" id="5000-10000" value="5000-10000">
+                            <label for="5000-10000">5000 - 10000$</label>
+                            <br>
+                            <input type="radio" name="budget" id="15000-20000" value="15000-20000">
+                            <label for="15000-20000">15000 - 20000$</label>
+                            <br>
+                            <input type="radio" name="budget" id="over20000" value="over20000">
+                            <label for="over20000">Over-20000$</label>
+                        </td>
+
+                        <td>
+                            <h3>Services Required : </h3>
+
+                            <input type="checkbox" value="UI / UX" name="services" id="ui/ux">
+                            <label for="ui/ux">UI / UX</label>
+                            <br>
+                            <input type="checkbox" value="Front-End Developer" name="services" id="front">
+                            <label for="front">Front-End Developer</label>
+                            <br>
+                            <input type="checkbox" value="Back-End Developer" name="services" id="back">
+                            <label for="back">Back-End Developer</label>
+                            <br>
+                            <input type="checkbox" value="Support" name="services" id="support">
+                            <label for="support">Support</label>
+                            <br>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label for="about">How Did You Hear About Me ?</label>
+                            <select name="about" id="about">
+                                <option value="" selected disabled hidden>--Select Source</option>
+                                <optgroup label="social-media">
+                                    <option value="Linkedin">LinkedIin</option>
+                                    <option value="Facebook">Facebook</option>
+                                </optgroup>
+                                <optgroup label="Media">
+                                    <option value="Instagram">Instagram</option>
+                                    <option value="Indeed">Indeed</option>
+                                </optgroup>
+                            </select>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+            <br>
+            <button type="submit"
+                style="background-color: blue; color: white; border-radius: 5px; border: none; padding: 6px;">Send
+                Data</button>
+            <button type="reset"
+                style="background-color: red; color: white; border-radius: 5px; border: none; padding: 6px;">Clear
+                Data</button>
+        </form>
+</body>
+
+</html>
